@@ -1,0 +1,7 @@
+# build tools, sources and working notes
+tools/
+source-assets/
+docs/superpowers/rulings/
+.playwright-mcp/
+node_modules/
+*.log
